@@ -1,0 +1,4 @@
+[{"capability":"code","source":"TanStack Start archive","outcome":"copied as-is","status":"migrated","next_action":"none"},
+{"capability":"records","source":"browser localStorage only","outcome":"no server database; kept on-device as in source","status":"verified","next_action":"none"},
+{"capability":"auth","source":"none","outcome":"n/a","status":"verified","next_action":"none"},
+{"capability":"external providers/secrets/webhooks/schedules","source":"none detected","outcome":"n/a","status":"verified","next_action":"none"}]

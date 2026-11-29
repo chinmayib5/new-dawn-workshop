@@ -1,0 +1,3 @@
+import { createFileRoute } from '@tanstack/react-router';
+import { ProfilePage } from '@/features/kaambol/pages';
+export const Route = createFileRoute('/profile')({head:()=>({meta:[{title:'My Profile — KaamBol'},{name:'description',content:'Manage your work details, language preferences and locally saved KaamBol records.'},{property:'og:title',content:'My Profile — KaamBol'},{property:'og:description',content:'Manage your work details, language preferences and locally saved KaamBol records.'},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'}]}),component:ProfilePage});

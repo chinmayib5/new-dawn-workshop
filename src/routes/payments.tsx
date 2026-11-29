@@ -1,0 +1,3 @@
+import { createFileRoute } from '@tanstack/react-router';
+import { PaymentsPage } from '@/features/kaambol/pages';
+export const Route = createFileRoute('/payments')({head:()=>({meta:[{title:'Payments — KaamBol'},{name:'description',content:'Track wages received, advances, outstanding amounts and upcoming payment reminders.'},{property:'og:title',content:'Payments — KaamBol'},{property:'og:description',content:'Track wages received, advances, outstanding amounts and upcoming payment reminders.'},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'}]}),component:PaymentsPage});

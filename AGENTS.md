@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+- Keep the ledger in the shared LedgerProvider with validated, versioned local storage; this prototype intentionally works without a backend or credentials.
+- Keep wage totals and voice extraction in the pure model module and test business rules there; all screens must share the same calculations.
+- Use content routes for Home, My Work, Payments and Profile with AppShell for shared navigation; route metadata must describe each page.
+- Store daily wage as the base day's earnings and add explicit overtime hours multiplied by an editable hourly overtime rate; never silently prorate a stated daily wage.
